@@ -14,6 +14,8 @@
 
 7. One of code owners approves pull request.
 
+8. If preserving the private branch, do 'git fetch' to update its mainline branch after the pull request is checked in.
+
 # The bitdribble-doc repository
 
 Changes to the bitdribble-doc repo follow the same process, preferably using the same branch name as the branch used in the bitdribble repo. The bitdribble-doc repo is, however, not built on Travis-CI, but on ReadTheDocs.com, which does not have support for building pull requests.
