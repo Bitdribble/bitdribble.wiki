@@ -14,7 +14,7 @@
 
 7. One of code owners approves pull request.
 
-8. If preserving the private branch, do 'git fetch' to update its mainline branch after the pull request is checked in.
+8. If preserving the private branch, do 'git fetch --all' to update its mainline branch after the pull request is checked in.
 
 # The bitdribble-doc repository
 
