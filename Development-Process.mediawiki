@@ -2,11 +2,11 @@
 
 * Check out private branch. In our example, the private branch is called `devel`.
 
-* Optionally set up Travis-CI build on the private branch
+* Optionally set up Travis-CI and DockerHub builds on the private branch.
 
 * Do development, test build on all supported platforms
 
-* If using Travis-CI, check for Travis-CI build completion success
+* If using Travis-CI or DockerHub, check their build completion success
 
 * Create git Pull Request
 
